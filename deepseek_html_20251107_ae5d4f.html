@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangla Video Hub - ফ্রি ভিডিও শেয়ারিং</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        
+        .hosting-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .hosting-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        
+        .hosting-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .hosting-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .price {
+            font-size: 2rem;
+            color: #e74c3c;
+            margin: 1rem 0;
+            font-weight: bold;
+        }
+        
+        .features {
+            list-style: none;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+        
+        .features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .features li:before {
+            content: "✓";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background: #2980b9;
+        }
+        
+        .steps-guide {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .steps-guide h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .step-number {
+            background: #3498db;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-weight: bold;
+        }
+        
+        .video-website-preview {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .preview-btn {
+            background: #e74c3c;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .preview-btn:hover {
+            background: #c0392b;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .hosting-options {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ফ্রি হোস্টিং দিয়ে ওয়েবসাইট বানান</h1>
+            <p>বিনামূল্যে আপনার HTML ওয়েবসাইট হোস্ট করুন এবং ভিডিও শেয়ার করে ইনকাম শুরু করুন</p>
+        </div>
+        
+        <div class="hosting-options">
+            <div class="hosting-card">
+                <h3>GitHub Pages</h3>
+                <div class="price">সম্পূর্ণ ফ্রি</div>
+                <ul class="features">
+                    <li>কস্টম ডোমেইন সাপোর্ট</li>
+                    <li>SSL সিকিউরিটি</li>
+                    <li>অটোমেটিক ডেপ্লয়মেন্ট</li>
+                    <li>সর্বোচ্চ ১GB স্টোরেজ</li>
+                    <li>সর্বোচ্চ ১০০GB ব্যান্ডউইথ</li>
+                </ul>
+                <a href="#github-steps" class="btn">ব্যবহার করুন</a>
+            </div>
+            
+            <div class="hosting-card">
+                <h3>Netlify</h3>
+                <div class="price">সম্পূর্ণ ফ্রি</div>
+                <ul class="features">
+                    <li>কস্টম ডোমেইন</li>
+                    <li>ফ্রি SSL</li>
+                    <li>কন্টিনিউয়াস ডেপ্লয়মেন্ট</li>
+                    <li>ফর্ম হ্যান্ডলিং</li>
+                    <li>100GB ব্যান্ডউইথ</li>
+                </ul>
+                <a href="#netlify-steps" class="btn">ব্যবহার করুন</a>
+            </div>
+            
+            <div class="hosting-card">
+                <h3>Vercel</h3>
+                <div class="price">সম্পূর্ণ ফ্রি</div>
+                <ul class="features">
+                    <li>গ্লোবাল CDN</li>
+                    <li>অটো SSL</li>
+                    <li>কস্টম ডোমেইন</li>
+                    <li>কন্টিনিউয়াস ডেপ্লয়মেন্ট</li>
+                    <li>100GB ব্যান্ডউইথ</li>
+                </ul>
+                <a href="#vercel-steps" class="btn">ব্যবহার করুন</a>
+            </div>
+        </div>
+        
+        <div class="steps-guide">
+            <h2>GitHub Pages এ ওয়েবসাইট হোস্ট করার步骤</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>GitHub অ্যাকাউন্ট তৈরি</h3>
+                    <p>github.com এ যান এবং ফ্রি অ্যাকাউন্ট তৈরি করুন</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>নতুন রিপোজিটরি তৈরি</h3>
+                    <p>YourUsername.github.io নামে রিপোজিটরি তৈরি করুন</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>HTML ফাইল আপলোড</h3>
+                    <p>আপনার index.html ফাইল রিপোজিটরিতে আপলোড করুন</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>ওয়েবসাইট একটিভ করুন</h3>
+                    <p>Settings > Pages থেকে GitHub Pages একটিভ করুন</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="steps-guide">
+            <h2>Netlify এ ওয়েবসাইট হোস্ট করার步骤</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Netlify অ্যাকাউন্ট তৈরি</h3>
+                    <p>netlify.com এ গিয়ে GitHub দিয়ে লগ ইন করুন</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>ড্র্যাগ অ্যান্ড ড্রপ</h3>
+                    <p>আপনার HTML ফোল্ডার Netlify এর ড্যাশবোর্ডে ড্রপ করুন</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>অটোমেটিক ডেপ্লয়</h3>
+                    <p>Netlify অটোমেটিকভাবে আপনার সাইট ডেপ্লয় করবে</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>কস্টম ডোমেইন সেটআপ</h3>
+                    <p>Domain settings থেকে কস্টম ডোমেইন যুক্ত করুন</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="video-website-preview">
+            <h2>আপনার ভিডিও শেয়ারিং ওয়েবসাইট রেডি!</h2>
+            <p>উপরের যেকোনো ফ্রি হোস্টিং ব্যবহার করে আপনার ওয়েবসাইট এখনই লাইভ করুন</p>
+            <a href="#" class="preview-btn" onclick="showWebsiteCode()">ওয়েবসাইটের সম্পূর্ণ কোড দেখুন</a>
+        </div>
+    </div>
+
+    <script>
+        function showWebsiteCode() {
+            alert('এই পেজের সম্পূর্ণ HTML কোড আপনি ব্রাউজারে Right Click > View Page Source করে দেখতে পারবেন। এই কোডটি কপি করে ফ্রি হোস্টিং এ আপলোড করুন!');
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all cards and steps
+        document.querySelectorAll('.hosting-card, .step').forEach(el => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
